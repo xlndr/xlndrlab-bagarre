@@ -1,0 +1,8 @@
+{
+  "id": "bingo",
+  "nom": "Bingo",
+  "description": "Identité du Bingo famille : nuit bleue, boule ambre.",
+  "acces": "base",
+  "barre": "#1f2a44",
+  "apercu": ["#1f2a44", "#ffb703", "#3a4a73", "#7bd389"]
+}

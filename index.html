@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bagarre">
+<meta name="theme-color" content="#1f2a44">
+<title>Bagarre xlndr · xlndr lab</title>
+<script src="kit/modules/saison.js"></script>
+<script src="kit/xlndr-kit.js" data-app="bagarre" data-theme="game-boy"></script>
+<script src="xlndr-compte.js" defer></script>
+<script src="kit/modules/xlndr-consent.js" data-app="bagarre" data-v="1" defer></script>
+<script src="kit/modules/xlndr-install.js" data-app="bagarre" defer></script>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;background:#1f2a44;color:#fff;font-family:system-ui,-apple-system,sans-serif}
+#lobby{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:12px;text-align:center;overflow:auto}
+h1{margin:0;font-size:1.5rem}
+button{touch-action:manipulation;font:inherit;border:0;border-radius:14px;padding:12px 18px;background:#ffb703;color:#222;font-weight:700}
+button.sec{background:#3a4a73;color:#fff}button:disabled{opacity:.4}
+input{font:inherit;font-size:1.1rem;border-radius:10px;border:0;padding:10px;width:11em;text-align:center;-webkit-user-select:text;user-select:text}
+.row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+#slots{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.slot{min-width:110px;padding:10px;border-radius:12px;background:#2c3a5e;border-bottom:5px solid var(--c)}
+.slot.vide{opacity:.4}
+#link{font-size:.8rem;word-break:break-all;max-width:90vw;opacity:.85;-webkit-user-select:text;user-select:text}
+#msg{min-height:1.3em;font-size:.95rem}
+.note{font-size:.75rem;opacity:.7;max-width:34em}
+#game{position:absolute;inset:0;display:none}
+#c{width:100%;height:100%;display:block;image-rendering:pixelated;background:#101a30;touch-action:none}
+#pad{position:absolute;inset:auto 0 0 0;height:36%;display:none;pointer-events:none}
+#pad button{position:absolute;bottom:calc(env(safe-area-inset-bottom) + 10px);width:84px;height:84px;border-radius:50%;opacity:.55;font-size:2rem;padding:0;pointer-events:auto;touch-action:none;background:#fff;color:#222}
+#bL{left:10px}#bR{left:108px}#bA{right:10px}#bJ{right:108px}
+#rot{display:none;position:absolute;top:6px;left:0;right:0;text-align:center;z-index:5;font-size:.9rem;pointer-events:none}
+@media (orientation:portrait){#game #rot{display:block}}
+</style>
+</head>
+<body>
+<div id="lobby">
+ <h1>🥊 Bagarre xlndr</h1>
+ <div id="home">
+  <p>Jusqu'à 4 joueur·ses, chacun·e sur son téléphone.</p>
+  <input id="name" maxlength="10" placeholder="Ton pseudo">
+  <div class="row" style="margin-top:10px"><button id="create">Créer une partie</button></div>
+ </div>
+ <div id="room" style="display:none">
+  <div id="slots"></div>
+  <p>Envoie ce lien aux autres :</p>
+  <div id="link"></div>
+  <div class="row" style="margin-top:8px"><button class="sec" id="share">Partager le lien</button><button id="start">Lancer</button></div>
+  <label style="margin-top:8px;display:block"><input type="checkbox" id="bots" checked style="width:auto"> Bots pour compléter</label>
+ </div>
+ <div id="msg"></div>
+ <div class="note">Parties en pair-à-pair (WebRTC) : la mise en relation passe par un service tiers et les joueur·ses voient l'adresse IP des autres. Aucune autre donnée n'est collectée.</div>
+</div>
+<div id="game"><div id="rot">↻ Tourne ton téléphone en paysage</div><canvas id="c" width="400" height="225"></canvas>
+ <div id="pad"><button id="bL">◀</button><button id="bR">▶</button><button id="bJ">⤒</button><button id="bA">👊</button></div></div>
+<script src="peerjs.min.js"></script>
+<script src="config.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

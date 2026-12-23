@@ -1,0 +1,14 @@
+{
+  "id": "pastel",
+  "nom": "Pastel",
+  "description": "Fond crème, couleurs douces, pour jouer en plein jour.",
+  "acces": "payant",
+  "prix": "0,99 €",
+  "barre": "#f3e9ff",
+  "apercu": [
+    "#f3e9ff",
+    "#ff9cc7",
+    "#9fe0f5",
+    "#ffd98e"
+  ]
+}

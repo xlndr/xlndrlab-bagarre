@@ -1,0 +1,9 @@
+{
+ "format": "xlndr-collecte/v1",
+ "app": "bagarre",
+ "nom": "Bagarre xlndr",
+ "version": 1,
+ "envoi_auto_n1": false,
+ "note": "v0 non publiée. Aucune donnée collectée. Le jeu en réseau passe en pair-à-pair (WebRTC) : voir legal.html.",
+ "donnees": []
+}

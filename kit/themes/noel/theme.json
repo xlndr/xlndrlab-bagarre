@@ -1,0 +1,26 @@
+{
+  "id": "noel",
+  "nom": "Noël",
+  "description": "Nuit d'hiver, rouge et or, guirlande et neige pixel. Offert, s'allume seul du 1er au 26 décembre.",
+  "acces": "offert",
+  "saison": {
+    "du": [
+      12,
+      1
+    ],
+    "au": [
+      12,
+      26
+    ]
+  },
+  "decor": "noel",
+  "barre": "#0f2433",
+  "neige": "#ffffff",
+  "apercu": [
+    "#0f2433",
+    "#e8394a",
+    "#ffd34e",
+    "#2f8f5b"
+  ],
+  "accessoire": "bonnet"
+}

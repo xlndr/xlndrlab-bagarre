@@ -1,0 +1,14 @@
+{
+  "id": "game-boy",
+  "nom": "Vert de poche",
+  "description": "Quatre verts façon console de poche des années 90 (palette originale xlndr lab).",
+  "acces": "payant",
+  "prix": "0,99 €",
+  "barre": "#0f380f",
+  "apercu": [
+    "#0f380f",
+    "#306230",
+    "#8bac0f",
+    "#9bbc0f"
+  ]
+}

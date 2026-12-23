@@ -1,0 +1,14 @@
+/* Thème « Pastel » : payant (0,99 €), fond clair. */
+:root[data-xk-theme="pastel"] {
+  --xk-fond: #f3e9ff;
+  --xk-fond-2: #ffe3f0;
+  --xk-encre: #4a3a6b;
+  --xk-texte: #4a3a6b;
+  --xk-papier: #fffaf2;
+  --xk-accent: #ffc857;
+  --xk-accent-2: #ff9cc7;
+  --xk-accent-3: #9fe0f5;
+  --xk-accent-4: #b9a6ff;
+  --xk-succes: #a8e6c1;
+  --xk-alerte: #ffbf86;
+}

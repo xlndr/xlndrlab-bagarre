@@ -1,0 +1,14 @@
+/* Thème « Bingo » : identité de l'app (thème de base). */
+:root[data-xk-theme="bingo"] {
+  --xk-fond: #1f2a44;
+  --xk-fond-2: #2c3a5e;
+  --xk-encre: #222222;
+  --xk-texte: #ffffff;
+  --xk-papier: #2c3a5e;
+  --xk-accent: #ffb703;
+  --xk-accent-2: #3a4a73;
+  --xk-accent-3: #4fd1ff;
+  --xk-accent-4: #7b5cff;
+  --xk-succes: #7bd389;
+  --xk-alerte: #ff9a3c;
+}

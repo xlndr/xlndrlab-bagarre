@@ -1,0 +1,72 @@
+{
+  "kit": "0.1.0",
+  "themes": [
+    {
+      "id": "bingo",
+      "nom": "Bingo",
+      "description": "Identité du Bingo famille : nuit bleue, boule ambre.",
+      "acces": "base",
+      "barre": "#1f2a44",
+      "apercu": [
+        "#1f2a44",
+        "#ffb703",
+        "#3a4a73",
+        "#7bd389"
+      ]
+    },
+    {
+      "id": "game-boy",
+      "nom": "Vert de poche",
+      "description": "Quatre verts façon console de poche des années 90 (palette originale xlndr lab).",
+      "acces": "payant",
+      "prix": "0,99 €",
+      "barre": "#0f380f",
+      "apercu": [
+        "#0f380f",
+        "#306230",
+        "#8bac0f",
+        "#9bbc0f"
+      ]
+    },
+    {
+      "id": "noel",
+      "nom": "Noël",
+      "description": "Nuit d'hiver, rouge et or, guirlande et neige pixel. Offert, s'allume seul du 1er au 26 décembre.",
+      "acces": "offert",
+      "saison": {
+        "du": [
+          12,
+          1
+        ],
+        "au": [
+          12,
+          26
+        ]
+      },
+      "decor": "noel",
+      "barre": "#0f2433",
+      "neige": "#ffffff",
+      "apercu": [
+        "#0f2433",
+        "#e8394a",
+        "#ffd34e",
+        "#2f8f5b"
+      ],
+      "accessoire": "bonnet"
+    },
+    {
+      "id": "pastel",
+      "nom": "Pastel",
+      "description": "Fond crème, couleurs douces, pour jouer en plein jour.",
+      "acces": "payant",
+      "prix": "0,99 €",
+      "barre": "#f3e9ff",
+      "apercu": [
+        "#f3e9ff",
+        "#ff9cc7",
+        "#9fe0f5",
+        "#ffd98e"
+      ]
+    }
+  ]
+}

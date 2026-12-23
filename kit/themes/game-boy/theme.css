@@ -1,0 +1,14 @@
+/* Thème « Vert de poche » : payant (0,99 €). En mode mesure, il ouvre la fenêtre d'achat factice de l'app. */
+:root[data-xk-theme="game-boy"] {
+  --xk-fond: #0f380f;
+  --xk-fond-2: #306230;
+  --xk-encre: #0f380f;
+  --xk-texte: #e0f0c0;
+  --xk-papier: #e0f0c0;
+  --xk-accent: #9bbc0f;
+  --xk-accent-2: #8bac0f;
+  --xk-accent-3: #c4dc6c;
+  --xk-accent-4: #306230;
+  --xk-succes: #9bbc0f;
+  --xk-alerte: #c4dc6c;
+}

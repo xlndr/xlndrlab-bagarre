@@ -1,0 +1,14 @@
+/* Thème « Noël » : saisonnier, offert. Le décor (guirlande + neige) vient de modules/saison.js. */
+:root[data-xk-theme="noel"] {
+  --xk-fond: #0f2433;
+  --xk-fond-2: #1d4a5e;
+  --xk-encre: #142233;
+  --xk-texte: #fdf6e8;
+  --xk-papier: #fdf6e8;
+  --xk-accent: #ffd34e;
+  --xk-accent-2: #e8394a;
+  --xk-accent-3: #9fd8ef;
+  --xk-accent-4: #2f8f5b;
+  --xk-succes: #6fdc9a;
+  --xk-alerte: #ff9a3c;
+}
